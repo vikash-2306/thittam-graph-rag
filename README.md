@@ -100,26 +100,9 @@ Filter by name, switch schemes or revisit a recent selection. Opening the menu c
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    UI[Streamlit and session memory] -->|Standard| M[Python conversation handler]
-    UI -->|Streaming| API[FastAPI and LangGraph]
-    M --> R[Input checks and intent routing]
-    API --> R
-    R -->|Exact details| J[(Local JSON)]
-    R -->|Direct or canonical lookup| N[(Neo4j)]
-    R -->|Ambiguous request| C[Groq or Gemini classification]
-    C -->|Validated intent and entity| N
-    J --> F[Python formatting]
-    N --> F
-    N -->|Synthesis required| P[Groq or Gemini generation]
-    F --> G[Output checks and record sources]
-    P -->|Generated answer| G
-    G --> A[Streamlit answer and technical details]
-    A -.->|Optional read| V[Neo4j relationship viewer]
-```
+![THITTAM architecture showing standard and streaming requests, retrieval, generation and validation](docs/architecture/overview.png)
 
-[Six detailed diagrams and implementation notes](docs/architecture/architecture.md)
+[Editable Mermaid source](docs/architecture/overview.mmd) · [Six detailed diagrams and implementation notes](docs/architecture/architecture.md)
 
 ## How it works
 
