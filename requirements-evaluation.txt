@@ -1,0 +1,5 @@
+# memory_chat imports Groq's exception types even with the fixture adapter.
+groq>=1,<2
+google-genai==2.34.0
+pytest>=8,<10
+pytest-asyncio>=1,<2

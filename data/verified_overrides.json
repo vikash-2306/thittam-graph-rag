@@ -1,0 +1,467 @@
+[
+  {
+    "correction_id": "UYEGP-v1",
+    "scheme_id": "MzM=",
+    "graph_scheme_id": "Scheme:MzM=",
+    "scheme_name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "original_values": {
+      "department": "Agriculture - Farmers Welfare Department",
+      "beneficiaries": "Manufacturers",
+      "funding_pattern": "15% of Project Cost",
+      "subsidy_percent": null,
+      "maximum_subsidy_inr": null,
+      "maximum_project_cost_inr": null,
+      "eligible_activities": null,
+      "minimum_education": null,
+      "age_general": null,
+      "age_special": null,
+      "annual_family_income_below_inr": null,
+      "promoter_general_percent": null,
+      "promoter_special_percent": null,
+      "income": null,
+      "application_process": "Embedded in UYEGP Scheme itself",
+      "eligibility": null,
+      "description": "Anywhere in Tamil Nadu"
+    },
+    "corrected_values": {
+      "department": "Micro, Small and Medium Enterprises Department",
+      "beneficiaries": "Educated unemployed youth",
+      "funding_pattern": "25% of project cost, capped at INR 375000. Maximum project cost INR 1500000. Promoter contribution: general 10%, special 5%.",
+      "subsidy_percent": 25,
+      "maximum_subsidy_inr": 375000,
+      "maximum_project_cost_inr": 1500000,
+      "eligible_activities": "Trading/business projects",
+      "minimum_education": "8th standard pass",
+      "age_general": [
+        18,
+        45
+      ],
+      "age_special": [
+        18,
+        55
+      ],
+      "annual_family_income_below_inr": 800000,
+      "promoter_general_percent": 10,
+      "promoter_special_percent": 5,
+      "income": "Annual family income below INR 800000",
+      "application_process": "Apply online through the official UYEGP portal.",
+      "eligibility": "Trading/business projects. Minimum 8th standard pass. General category age 18 to 45 years, special category age 18 to 55 years. Annual family income below INR 800000.",
+      "description": "Anywhere in Tamil Nadu. Trading/business projects. Minimum 8th standard pass. General category age 18 to 45 years, special category age 18 to 55 years. Annual family income below INR 800000."
+    },
+    "authoritative_sources": [
+      "policy",
+      "portal",
+      "guidance"
+    ],
+    "field_level_evidence": {
+      "department": {
+        "sources": [
+          "policy"
+        ],
+        "claim": "Micro, Small and Medium Enterprises Department",
+        "review_required": true
+      },
+      "beneficiaries": {
+        "sources": [
+          "policy",
+          "guidance"
+        ],
+        "claim": "Educated unemployed youth",
+        "review_required": true
+      },
+      "funding_pattern": {
+        "sources": [
+          "policy"
+        ],
+        "claim": "25% of project cost, capped at INR 375000. Maximum project cost INR 1500000. Promoter contribution: general 10%, special 5%.",
+        "review_required": true
+      },
+      "subsidy_percent": {
+        "sources": [
+          "policy"
+        ],
+        "claim": 25,
+        "review_required": true
+      },
+      "maximum_subsidy_inr": {
+        "sources": [
+          "policy"
+        ],
+        "claim": 375000,
+        "review_required": true
+      },
+      "maximum_project_cost_inr": {
+        "sources": [
+          "policy"
+        ],
+        "claim": 1500000,
+        "review_required": true
+      },
+      "eligible_activities": {
+        "sources": [
+          "policy",
+          "guidance"
+        ],
+        "claim": "Trading/business projects",
+        "review_required": true
+      },
+      "minimum_education": {
+        "sources": [
+          "policy"
+        ],
+        "claim": "8th standard pass",
+        "review_required": true
+      },
+      "age_general": {
+        "sources": [
+          "policy"
+        ],
+        "claim": [
+          18,
+          45
+        ],
+        "review_required": true
+      },
+      "age_special": {
+        "sources": [
+          "policy"
+        ],
+        "claim": [
+          18,
+          55
+        ],
+        "review_required": true
+      },
+      "annual_family_income_below_inr": {
+        "sources": [
+          "portal"
+        ],
+        "claim": 800000,
+        "review_required": true
+      },
+      "promoter_general_percent": {
+        "sources": [
+          "policy"
+        ],
+        "claim": 10,
+        "review_required": true
+      },
+      "promoter_special_percent": {
+        "sources": [
+          "policy"
+        ],
+        "claim": 5,
+        "review_required": true
+      },
+      "income": {
+        "sources": [
+          "portal"
+        ],
+        "claim": "Annual family income below INR 800000",
+        "review_required": true
+      },
+      "application_process": {
+        "sources": [
+          "guidance",
+          "portal"
+        ],
+        "claim": "Apply online through the official UYEGP portal.",
+        "review_required": true
+      },
+      "eligibility": {
+        "sources": [
+          "policy",
+          "portal"
+        ],
+        "claim": "Trading/business projects. Minimum 8th standard pass. General category age 18 to 45 years, special category age 18 to 55 years. Annual family income below INR 800000.",
+        "review_required": true
+      },
+      "description": {
+        "sources": [
+          "policy",
+          "portal",
+          "raw"
+        ],
+        "claim": "Anywhere in Tamil Nadu. Trading/business projects. Minimum 8th standard pass. General category age 18 to 45 years, special category age 18 to 55 years. Annual family income below INR 800000.",
+        "review_required": true
+      }
+    },
+    "correction_reason": "Resolve copied directory figures against applicable MSME rules. Confirm scope and income independently.",
+    "source_priority": [
+      "government_order",
+      "department_policy",
+      "scheme_portal",
+      "government_directory",
+      "scraped_record"
+    ],
+    "policy_reference": "MSME Policy Note 2025-26, section 2.2.4, printed page 25, PDF page 28",
+    "effective_date": null,
+    "publication_date": null,
+    "expiry_date": null,
+    "verification_date": null,
+    "approval_status": "PENDING_APPROVAL",
+    "approved_by": null,
+    "approved_at": null,
+    "version": 1,
+    "original_record_hash": "e054c8a41b1933dfb7873e50f46b732761dcb55701f9751172fb4db8b0bdfdfd",
+    "corrected_record_hash": "79a804d0bff6da0363c8db78e5a091c673f61904f1b49206ad32252090e669e5",
+    "conflicts": {
+      "department": "Directory assigns Agriculture.",
+      "beneficiaries": "Manufacturers is inconsistent with the policy target. Review proposed youth mapping.",
+      "funding_pattern": "Directory and scraped record state 15% of project cost.",
+      "eligible_activities": "Policy specifies trading only. Confirm scope before permitting broader business activities.",
+      "age_general": "FAQ upper limit 35.",
+      "age_special": "FAQ upper limit 45.",
+      "annual_family_income_below_inr": "Policy page does not specify income. Portal unavailable. FAQ references INR 150000 or less. Verify strict boundary and applicability.",
+      "description": "Original geographic text retained. Confirm applicability.",
+      "application_process": "Original embeds application in scheme. Confirm online route."
+    },
+    "conflicting_sources": [
+      "directory",
+      "raw",
+      "faq"
+    ]
+  },
+  {
+    "correction_id": "UYEGP-v2",
+    "scheme_id": "MzM=",
+    "graph_scheme_id": "Scheme:MzM=",
+    "scheme_name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "original_values": {
+      "department": "Agriculture - Farmers Welfare Department",
+      "beneficiaries": "Manufacturers",
+      "subsidy_percent": null,
+      "maximum_subsidy_inr": null,
+      "maximum_project_cost_inr": null,
+      "promoter_general_percent": null,
+      "promoter_special_percent": null,
+      "minimum_education": null,
+      "application_process": "Embedded in UYEGP Scheme itself"
+    },
+    "corrected_values": {
+      "department": "Micro, Small and Medium Enterprises Department",
+      "beneficiaries": "Educated unemployed youth",
+      "subsidy_percent": 25,
+      "maximum_subsidy_inr": 375000,
+      "maximum_project_cost_inr": 1500000,
+      "promoter_general_percent": 10,
+      "promoter_special_percent": 5,
+      "minimum_education": "8th standard pass",
+      "application_process": "Apply online through the official UYEGP portal."
+    },
+    "authoritative_sources": [
+      "policy",
+      "guidance",
+      "application",
+      "filing",
+      "reviewed_portal"
+    ],
+    "field_level_evidence": {
+      "department": {
+        "claim": "Micro, Small and Medium Enterprises Department",
+        "sources": [
+          "policy"
+        ],
+        "review_required": true
+      },
+      "beneficiaries": {
+        "claim": "Educated unemployed youth",
+        "sources": [
+          "policy",
+          "guidance"
+        ],
+        "review_required": true
+      },
+      "subsidy_percent": {
+        "claim": 25,
+        "sources": [
+          "policy"
+        ],
+        "review_required": true
+      },
+      "maximum_subsidy_inr": {
+        "claim": 375000,
+        "sources": [
+          "policy"
+        ],
+        "review_required": true
+      },
+      "maximum_project_cost_inr": {
+        "claim": 1500000,
+        "sources": [
+          "policy"
+        ],
+        "review_required": true
+      },
+      "promoter_general_percent": {
+        "claim": 10,
+        "sources": [
+          "policy"
+        ],
+        "review_required": true
+      },
+      "promoter_special_percent": {
+        "claim": 5,
+        "sources": [
+          "policy"
+        ],
+        "review_required": true
+      },
+      "minimum_education": {
+        "claim": "8th standard pass",
+        "sources": [
+          "policy"
+        ],
+        "review_required": true
+      },
+      "application_process": {
+        "claim": "Apply online through the official UYEGP portal.",
+        "sources": [
+          "application",
+          "filing",
+          "guidance"
+        ],
+        "review_required": true
+      }
+    },
+    "correction_reason": "Separate reviewed funding terms from unresolved eligibility and preserve competing source claims.",
+    "source_priority": [
+      "government_order",
+      "department_policy",
+      "scheme_portal",
+      "government_directory",
+      "scraped_record"
+    ],
+    "policy_reference": "MSME Policy Note 2025-26, section 2.2.4, printed page 25, PDF page 28",
+    "effective_date": null,
+    "publication_date": null,
+    "expiry_date": null,
+    "verification_date": null,
+    "approval_status": "PENDING_APPROVAL",
+    "approved_by": null,
+    "approved_at": null,
+    "version": 2,
+    "original_record_hash": "e054c8a41b1933dfb7873e50f46b732761dcb55701f9751172fb4db8b0bdfdfd",
+    "corrected_record_hash": "ad412ae9f61b6ccc4417f3be340231b40d067544432f1e74f9796b12703572a5",
+    "conflicts": {
+      "department": "Directory assigns Agriculture.",
+      "beneficiaries": "Manufacturers is inconsistent with the policy target. Review proposed youth mapping.",
+      "subsidy_percent": "Directory and scraped record state 15% of project cost.",
+      "application_process": "Original embeds application in scheme. Confirm online route."
+    },
+    "conflicting_sources": [
+      "directory",
+      "raw",
+      "faq",
+      "reviewed_portal"
+    ],
+    "supersedes": "UYEGP-v1",
+    "approval_mode": "FIELD_LEVEL",
+    "conditions": {
+      "eligible_activities": {
+        "proposed_value": "Trading activities only",
+        "competing_values": [
+          "Trading/business projects"
+        ],
+        "source_references": [
+          "policy",
+          "reviewed_portal",
+          "guidance"
+        ],
+        "resolution_status": "UNRESOLVED",
+        "effective_period": {
+          "from": null,
+          "through": null
+        },
+        "reviewer_notes": "Policy restricts scope to trading. Do not extend to all business projects."
+      },
+      "age_general": {
+        "proposed_value": [
+          18,
+          45
+        ],
+        "competing_values": [
+          {
+            "minimum_exclusive": 18,
+            "maximum": 35
+          }
+        ],
+        "source_references": [
+          "policy",
+          "guidance",
+          "faq"
+        ],
+        "resolution_status": "UNRESOLVED",
+        "effective_period": {
+          "from": null,
+          "through": null
+        },
+        "reviewer_notes": "FAQ describes above 18 with upper limit 35. Verify applicable age boundaries."
+      },
+      "age_special": {
+        "proposed_value": [
+          18,
+          55
+        ],
+        "competing_values": [
+          {
+            "minimum_exclusive": 18,
+            "maximum": 45
+          }
+        ],
+        "source_references": [
+          "policy",
+          "guidance",
+          "faq"
+        ],
+        "resolution_status": "UNRESOLVED",
+        "effective_period": {
+          "from": null,
+          "through": null
+        },
+        "reviewer_notes": "FAQ describes above 18 with upper limit 45. Verify applicable age boundaries."
+      },
+      "annual_family_income_inr": {
+        "proposed_value": 800000,
+        "competing_values": [
+          150000
+        ],
+        "source_references": [
+          "reviewed_portal",
+          "faq"
+        ],
+        "resolution_status": "UNRESOLVED",
+        "effective_period": {
+          "from": null,
+          "through": null
+        },
+        "reviewer_notes": "Independent review reports INR 800000. FAQ mentions INR 150000. Policy page 25 does not settle income."
+      },
+      "income_operator": {
+        "proposed_value": "<",
+        "competing_values": [
+          "<="
+        ],
+        "source_references": [
+          "reviewed_portal",
+          "faq"
+        ],
+        "resolution_status": "UNRESOLVED",
+        "effective_period": {
+          "from": null,
+          "through": null
+        },
+        "reviewer_notes": "Independent review found both below and not exceeding at INR 800000. Exact attribution pending. FAQ uses a different threshold. Do not decide at equality."
+      }
+    },
+    "supporting_sources": [
+      "guidance",
+      "application",
+      "filing"
+    ],
+    "original_source_url": "https://www.tn.gov.in/scheme_details.php?id=MzM=",
+    "authoritative_source_url": "https://storage.investingintamilnadu.com/Guidance/Uploads/Others/msme_e_pn_2025_26.pdf#page=28",
+    "source_effective_date": null,
+    "verification_status": "PENDING_REVIEW"
+  }
+]

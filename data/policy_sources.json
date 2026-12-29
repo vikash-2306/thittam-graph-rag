@@ -1,0 +1,92 @@
+{
+  "policy": {
+    "kind": "department_policy",
+    "url": "https://storage.investingintamilnadu.com/Guidance/Uploads/Others/msme_e_pn_2025_26.pdf#page=28",
+    "reference": "MSME Policy Note 2025-26, section 2.2.4, printed page 25, PDF page 28",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  },
+  "portal": {
+    "kind": "scheme_portal",
+    "url": "https://www.msmeonline.tn.gov.in/uyegp/uyegp_desc.php",
+    "reference": "User supplied. Page unavailable during preparation.",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  },
+  "guidance": {
+    "kind": "department_policy",
+    "url": "https://msmeonline.tn.gov.in/pdf/RTI_ENGLISH_%20UPDATION_PDF_REG.pdf#page=7",
+    "reference": "Department RTI scheme summary, UYEGP online applications and business sector",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  },
+  "faq": {
+    "kind": "scheme_portal",
+    "url": "https://www.msmeonline.tn.gov.in/uyegp/pdf/faqs.pdf#page=1",
+    "reference": "FAQ question 1 gives different ages and family income. Applicability unresolved.",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  },
+  "directory": {
+    "kind": "government_directory",
+    "url": "https://www.tn.gov.in/scheme_details.php?id=MzM=",
+    "reference": "Original conflicting department, beneficiaries and funding",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  },
+  "raw": {
+    "kind": "scraped_record",
+    "url": "https://www.tn.gov.in/scheme_details.php?id=MzM=",
+    "reference": "data/raw_schemes.json MzM=",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  },
+  "application": {
+    "kind": "scheme_portal",
+    "url": "https://www.msmeonline.tn.gov.in/uyegp/",
+    "reference": "UYEGP application portal cited by the department RTI summary. Live availability not established.",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  },
+  "filing": {
+    "kind": "scheme_portal",
+    "url": "https://msmeonline.tn.gov.in/uyegp/pdf/Dos_Donot.pdf#page=1",
+    "reference": "Department online application instructions, page 1",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  },
+  "reviewed_portal": {
+    "kind": "scheme_portal",
+    "url": "https://www.msmeonline.tn.gov.in/uyegp/uyegp_desc.php",
+    "reference": "Independent file review reported trading/business projects and an income threshold. Current wording and applicability need confirmation.",
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "government_order": null,
+    "scheme_id": "MzM="
+  }
+}

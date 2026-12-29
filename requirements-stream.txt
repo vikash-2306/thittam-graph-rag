@@ -1,0 +1,17 @@
+# requirements-stream.txt
+# Python 3.11+
+# pip install -r requirements-stream.txt
+
+langgraph>=1.1,<2
+langchain-core>=1.2,<2
+langchain-groq>=1.1,<2
+google-genai==2.34.0
+fastapi>=0.121,<1
+uvicorn>=0.35,<1
+sse-starlette>=3.1,<4
+httpx>=0.28,<1
+httpx-sse>=0.4.3,<1
+python-dotenv>=1,<2
+streamlit>=1.50,<2
+pytest>=8,<10
+pytest-asyncio>=1,<2
